@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "station_id": "INDSTN_005",
+        "timestamp": "2026-02-24T10:00:00",
+        "model_version": "ProfileLSTM_v2.0",
+        "target_hour": 10,
+        "is_weekend": false
+    },
+    "forecast": {
+        "next_hour_kwh": 6.38,
+        "profile_baseline_kwh": 6.86,
+        "lstm_correction_kwh": 5.26,
+        "confidence_score": 0.92
+    },
+    "station_stats": {
+        "historical_mean_kwh": 6.36,
+        "historical_peak_kwh": 173.75,
+        "total_sessions_recorded": 37
+    },
+    "status": {
+        "current_load_percent": 8.0,
+        "risk_level": "LOW",
+        "recommended_action": "Encourage_Charging"
+    }
+}

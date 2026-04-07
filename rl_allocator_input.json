@@ -1,0 +1,16 @@
+{
+    "metadata": {
+        "station_id": "INDSTN_028",
+        "timestamp": "2025-10-15T18:00:00",
+        "model_version": "LSTM_v1.0"
+    },
+    "forecast": {
+        "next_hour_kwh": 3.09,
+        "confidence_score": 0.92
+    },
+    "status": {
+        "current_load_percent": 3.9,
+        "risk_level": "LOW",
+        "recommended_action": "Encourage_Charging"
+    }
+}
